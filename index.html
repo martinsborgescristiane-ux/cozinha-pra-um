@@ -25,7 +25,7 @@
       html { scroll-behavior: smooth; }
       body {
         margin: 0;
-        font-family: Inter, system-ui, sans-serif;
+        font-family: 'Inter', system-ui, sans-serif;
         color: var(--ink);
         background: var(--cream);
         line-height: 1.55;
@@ -33,13 +33,16 @@
       }
       a { color: inherit; }
       button { font-family: inherit; min-height: 2rem; }
+
       .wrap { max-width: 1120px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+      /* ---------- Header ---------- */
       header.site {
         display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
         gap: 12px; padding-top: 20px; padding-bottom: 20px;
       }
       .logo {
-        font-family: Fraunces, serif; font-weight: 800; font-size: 22px; color: var(--green);
+        font-family: 'Fraunces', serif; font-weight: 800; font-size: 22px; color: var(--green);
         text-decoration: none;
       }
       .cta {
@@ -53,9 +56,12 @@
       .cta-sm { font-size: 16px; padding: 12px 22px; }
       .cta-lg { font-size: 18px; padding: 16px 32px; }
       .cta-xl { font-size: 20px; padding: 18px 40px; margin-top: 24px; }
+      /* Placeholder do checkout Kiwify: vira link quando a Cristiane colar a URL */
       .cta-placeholder { cursor: not-allowed; opacity: .92; }
       .cta-placeholder:hover { background: var(--red); }
       .cta-placeholder:active { transform: none; }
+
+      /* ---------- Hero ---------- */
       .hero {
         display: flex; flex-wrap: wrap; gap: 48px; align-items: center;
         padding-top: 40px; padding-bottom: 72px;
@@ -66,12 +72,14 @@
         text-transform: uppercase; color: var(--red);
       }
       h1 {
-        margin: 0; font-family: Fraunces, serif; font-weight: 800;
+        margin: 0; font-family: 'Fraunces', serif; font-weight: 800;
         font-size: clamp(40px, 6.5vw, 56px); line-height: 1.02; letter-spacing: -1.5px; color: var(--green);
       }
       .hero-sub { margin: 24px 0 0; font-size: 20px; max-width: 520px; }
       .hero-actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
       .hero-note { font-size: 16px; font-weight: 600; color: var(--green); }
+
+      /* ---------- Capa do ebook ---------- */
       .hero-cover { flex: 1 1 300px; display: flex; justify-content: center; }
       .book {
         width: 300px; max-width: 82vw; height: 420px; background: var(--cream);
@@ -85,7 +93,7 @@
       }
       .book-top .accent { color: var(--red); white-space: nowrap; }
       .book-title {
-        margin-top: 22px; font-family: Fraunces, serif; font-weight: 800;
+        margin-top: 22px; font-family: 'Fraunces', serif; font-weight: 800;
         font-size: 46px; line-height: .95; letter-spacing: -1px; color: var(--green);
       }
       .book-sub { margin-top: 14px; font-size: 14px; font-weight: 500; color: var(--green); }
@@ -97,35 +105,43 @@
         font-size: 12px; font-weight: 700; color: var(--green);
         border-top: 1.5px solid var(--green); padding-top: 8px;
       }
+
+      /* ---------- Seções ---------- */
       h2 {
-        font-family: Fraunces, serif; font-weight: 800;
+        font-family: 'Fraunces', serif; font-weight: 800;
         font-size: clamp(32px, 5vw, 40px); line-height: 1.1;
       }
       section { padding-top: 72px; padding-bottom: 72px; }
+
       .problems { background: var(--green); color: var(--cream); }
       .problems h2 { margin: 0 0 40px; color: var(--cream); }
       .problems-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
       .problem { border-top: 3px solid var(--yellow); padding-top: 16px; }
       .problem h3 { margin: 0 0 8px; font-weight: 700; font-size: 20px; color: var(--yellow); }
       .problem p { margin: 0; font-size: 17px; }
+
       .inside h2 { margin: 0 0 32px; color: var(--green); }
       .inside-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 48px; }
       .inside-item { border-bottom: 1px solid var(--line); padding: 14px 0; font-size: 18px; }
       .inside-item strong { color: var(--red); }
+
       .forwho { background: var(--sand); }
       .forwho h2 { margin: 0 0 24px; color: var(--green); }
       .forwho ul { margin: 0; padding-left: 22px; font-size: 19px; max-width: 700px; }
       .forwho li { margin-bottom: 10px; }
       .forwho li:last-child { margin-bottom: 0; }
+
       .buy { text-align: center; padding-top: 80px; padding-bottom: 80px; }
       .buy h2 { margin: 0; font-size: clamp(34px, 5.5vw, 44px); color: var(--green); }
       .buy p.lead { margin: 20px auto 0; font-size: 20px; max-width: 560px; }
       .price { margin: 20px 0 0; font-size: 28px; font-weight: 700; color: var(--red); }
+
       footer {
         border-top: 1px solid var(--line); padding: 28px 24px;
         text-align: center; font-size: 15px; color: var(--footer-ink);
       }
       footer p { margin: 0; }
+
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
         .cta { transition: none; }
@@ -137,7 +153,9 @@
       <a class="logo" href="#">Cozinha pra Um</a>
       <a class="cta cta-sm" href="#comprar">Quero o ebook</a>
     </header>
+
     <main>
+      <!-- Hero -->
       <section class="hero wrap" style="padding-top:40px;">
         <div class="hero-copy">
           <p class="eyebrow">Ebook com 25 receitas</p>
@@ -162,6 +180,8 @@
           </div>
         </div>
       </section>
+
+      <!-- Problemas -->
       <section class="problems">
         <div class="wrap">
           <h2>Cozinhar sozinho tem problemas que receita de família não resolve</h2>
@@ -181,6 +201,8 @@
           </div>
         </div>
       </section>
+
+      <!-- O que tem dentro -->
       <section class="inside wrap">
         <h2>O que tem dentro</h2>
         <div class="inside-list">
@@ -194,6 +216,8 @@
           <div class="inside-item"><strong>+</strong> tabela de conservação na geladeira e no freezer</div>
         </div>
       </section>
+
+      <!-- Para quem é -->
       <section class="forwho">
         <div class="wrap">
           <h2>Para quem é</h2>
@@ -205,13 +229,17 @@
           </ul>
         </div>
       </section>
+
+      <!-- Comprar -->
       <section class="buy wrap" id="comprar">
         <h2>Comece a cozinhar para você hoje</h2>
         <p class="lead">Ebook em PDF com acesso imediato depois da compra.</p>
         <p class="price">R$ 19,90</p>
-        <button type="button" class="cta cta-xl cta-placeholder" disabled aria-disabled="true">Quero o ebook</button>
+
+        <a class="cta cta-xl" href="https://pay.kiwify.com.br/evSz8ap" target="_blank" rel="noopener">Quero o ebook</a>
       </section>
     </main>
+
     <footer>
       <p>Cozinha pra Um · Cristiane Borges · 2026</p>
     </footer>
